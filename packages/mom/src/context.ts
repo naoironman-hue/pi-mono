@@ -287,6 +287,26 @@ export class MomSettingsManager {
 		// No-op for mom
 	}
 
+	reload(): void {
+		this.settings = this.load();
+	}
+
+	getTheme(): string | undefined {
+		return undefined;
+	}
+
+	getImageAutoResize(): boolean {
+		return true;
+	}
+
+	getShellCommandPrefix(): string | undefined {
+		return undefined;
+	}
+
+	getBranchSummarySettings(): { reserveTokens: number } {
+		return { reserveTokens: 16384 };
+	}
+
 	getHookPaths(): string[] {
 		return []; // Mom doesn't use hooks
 	}
